@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElectroStore | Componentes Electrónicos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <h1>Electro<span>Store</span></h1>
+      </div>
+      
+      <div class="search-bar">
+        <input type="text" id="buscador" placeholder="Buscar resistencia, TRIAC, Arduino...">
+      </div>
+
+      <button class="btn-carrito" id="btn-abrir-carrito">
+        🛒 Carrito (<span id="contador-carrito">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <!-- Filtros de categoría -->
+  <nav class="filtros container">
+    <button class="btn-filtro activo" data-categoria="todos">Todos</button>
+    <button class="btn-filtro" data-categoria="pasivos">Pasivos (R/C)</button>
+    <button class="btn-filtro" data-categoria="semiconductores">Semiconductores</button>
+    <button class="btn-filtro" data-categoria="placas">Placas y Sensores</button>
+    <button class="btn-filtro" data-categoria="herramientas">Prototipado</button>
+  </nav>
+
+  <!-- Catálogo Principal -->
+  <main class="container">
+    <section id="catalogo-productos" class="grid-productos">
+      <!-- Los productos se cargan dinámicamente desde app.js -->
+    </section>
+  </main>
+
+  <!-- Panel Lateral del Carrito (Modal) -->
+  <aside id="panel-carrito" class="carrito-overlay oculto">
+    <div class="carrito-contenido">
+      <div class="carrito-header">
+        <h2>Tu Pedido</h2>
+        <button id="btn-cerrar-carrito" class="btn-cerrar">✖</button>
+      </div>
+
+      <div id="lista-carrito" class="carrito-items">
+        <!-- Items del carrito -->
+      </div>
+
+      <div class="carrito-footer">
+        <div class="cupon-box">
+          <input type="text" id="input-cupon" placeholder="Cupón (ej. UNIAJC10)">
+          <button id="btn-aplicar-cupon">Aplicar</button>
+        </div>
+        <p id="mensaje-cupon" class="mensaje-cupon"></p>
+
+        <div class="resumen-totales">
+          <p>Subtotal: <span id="subtotal-precio">$0</span></p>
+          <p>Descuento: <span id="descuento-precio">-$0</span></p>
+          <p class="total-final">Total: <span id="total-precio">$0</span></p>
+        </div>
+
+        <div class="carrito-acciones">
+          <button id="btn-vaciar" class="btn-secundario">Vaciar</button>
+          <button id="btn-comprar" class="btn-primario">Finalizar Compra</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <p>Proyecto de Curso HTML, CSS y JavaScript — ElectroStore &copy; 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
