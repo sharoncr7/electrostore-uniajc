@@ -35,5 +35,5 @@ electrostore-uniajc/
 ```
 
 ## 👨‍💻 Autores
-* **[Sharon Bolivar y Alexander Solarte]** — *Desarrollo Frontend* — [@sharoncr7 y alexsolarte0928-netizen](https://github.com[sharoncr7])
+* **[Sharon Bolivar, Alexander Solarte y Karen Muñoz]** — *Desarrollo Frontend* — [@sharoncr7, alexsolarte0928-netizen y KARENMUNOZ995](https://github.com[sharoncr7])
 * **Docente:** Gabriel Pérez Moreno (`uniajc-gperezm`)
